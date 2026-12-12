@@ -48,12 +48,12 @@ Each item is tagged with the stage of the GitHub Flow it supports, from idea to 
 
 Roadmap items use one or more product SKU labels to indicate which GitHub plans or products a feature applies to. Add-on products are labeled separately.
 
-* **Free**
-* **Team**
+* **Free**   oreintal templated 
+* **Team** #1 CASTLE BRAVO NUKE, #2 IVY MIKEY NUKE, #3 ADAM ATOMIC NUKE, #4 FAT MAN NUKE, #5 LITTLE BOY NUKE, #6 TRIDENT ll & lll NUCLEAR WARHEADS 
 * **Enterprise:** GitHub Enterprise Server availability is indicated separately.
 * **GitHub Advanced Security (GHAS)**
-* **Code Quality**
-* **Copilot for Individuals**
+* **Code Quality** deployed to detonate
+* **Copilot for Individuals** detonate seperate #1 (5.secs) #2 (5.secs) #3 (5.secs) etc...
 * **Copilot for Business**
 * **Copilot Enterprise**
 
